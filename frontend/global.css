@@ -1,0 +1,202 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+.text-2xl {
+    font-size: 1.5rem; 
+}
+@media (min-width: 768px) {
+    .text-2xl {
+        font-size: 1.8rem;
+    }
+}
+@media (min-width: 1024px) {
+    .text-2xl {
+        font-size: 2.2rem;
+    }
+}
+
+
+.text-4xl {
+    font-size: 1.8rem; 
+}
+.md\:text-6xl {
+    font-size: 2.5rem; 
+}
+@media (min-width: 1024px) {
+    .md\:text-6xl {
+        font-size: 3.5rem; 
+    }
+}
+
+
+.text-3xl {
+    font-size: 1.5rem; 
+}
+.md\:text-5xl {
+    font-size: 2.2rem; 
+}
+@media (min-width: 1024px) {
+    .md\:text-5xl {
+        font-size: 3rem; 
+    }
+}
+
+
+.text-xl {
+    font-size: 1.1rem; 
+}
+.md\:text-2xl {
+    font-size: 1.3rem; 
+}
+@media (min-width: 1024px) {
+    .md\:text-2xl {
+        font-size: 1.5rem; 
+    }
+}
+
+
+.word-break\: break-all {
+    word-break: break-all;
+}
+
+.policyOrbitalShell {
+    margin-top: 2rem; 
+    padding-left: 1.5rem; 
+    padding-right: 1.5rem; 
+    max-width: 800px; 
+    margin-left: auto; 
+    margin-right: auto; 
+}
+
+
+.policyOrbitalShell h1 {
+    font-size: 1.8rem; 
+    font-weight: 700; 
+    line-height: 1.2; 
+    margin-top: 2.5rem; 
+    margin-bottom: 1rem; 
+}
+
+.policyOrbitalShell h2 {
+    font-size: 1.5rem; 
+    font-weight: 700;
+    line-height: 1.3;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.policyOrbitalShell h3 {
+    font-size: 1.25rem; 
+    font-weight: 600; 
+    line-height: 1.4;
+    margin-top: 1.8rem;
+    margin-bottom: 0.7rem;
+}
+
+.policyOrbitalShell h4 {
+    font-size: 1.1rem; 
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 1.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.policyOrbitalShell h5 {
+    font-size: 1rem; 
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.policyOrbitalShell p {
+    font-size: 1rem; 
+    line-height: 1.6; 
+    margin-bottom: 1rem; 
+}
+
+
+.policyOrbitalShell ul {
+    list-style-type: disc; 
+    margin-top: 1rem; 
+    margin-bottom: 1rem; 
+    padding-left: 1.5rem; 
+}
+
+
+.policyOrbitalShell li {
+    font-size: 1rem; 
+    line-height: 1.6; 
+    margin-bottom: 0.5rem; 
+}
+input, textarea{
+    color: white;
+}
+   .games-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .game-card {
+      background: #1c1c1c;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,.4);
+      transition: transform .3s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+    .titiles-games{
+        text-align: center;
+    }
+    .game-content {
+      padding: 16px;
+      text-align: center;
+    }
+
+    .game-title {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .play-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #ff9800;
+      color: #000;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: background .3s;
+    }
+
+    .play-btn:hover {
+      background: #ffc107;
+    }

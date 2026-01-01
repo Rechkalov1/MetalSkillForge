@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaSkillForge - The Cartridge Blowing Myth</title>
+    <meta name="description" content="Explore the nostalgic myth of blowing into Nintendo cartridges. A deep dive into 90s gaming culture, collective belief, and the magic we believed in.">
+    <meta name="keywords" content="gaming, 90s, retro games, Nintendo, cartridge blowing, video games, nostalgia, gaming culture, MetaSkillForge">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="frontend/global.css">
+<link rel="icon" type="image/png" href="frontend/visuals/favicon.png">
+</head>
+<body class="bg-gray-900 text-white font-poppins antialiased">
+
+    <header class="bg-gray-950 shadow-lg py-4 fixed top-0 left-0 w-full z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="./" class="flex items-center space-x-2">
+                <img src="frontend/visuals/logo.png" alt="MetaSkillForge Logo" class="h-8 w-8">
+                <span class="text-2xl font-bold text-green-400">MetaSkillForge</span>
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#ritual-intro" class="text-gray-300 hover:text-green-400 transition duration-300">The Ritual</a>
+                <a href="#why-it-worked" class="text-gray-300 hover:text-green-400 transition duration-300">The Belief</a>
+                <a href="#culture" class="text-gray-300 hover:text-green-400 transition duration-300">Culture</a>
+                <a href="#contact-form" class="text-gray-300 hover:text-green-400 transition duration-300">Contact</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-300 hover:text-green-400 focus:outline-none">
+                    <i class="bx bx-menu text-3xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 py-4 absolute top-full left-0 w-full shadow-lg">
+            <nav class="flex flex-col items-center space-y-4">
+                <a href="#ritual-intro" class="text-gray-300 hover:text-green-400 transition duration-300 py-2 w-full text-center" data-scroll-to="#ritual-intro">The Ritual</a>
+                <a href="#why-it-worked" class="text-gray-300 hover:text-green-400 transition duration-300 py-2 w-full text-center" data-scroll-to="#why-it-worked">The Belief</a>
+                <a href="#culture" class="text-gray-300 hover:text-green-400 transition duration-300 py-2 w-full text-center" data-scroll-to="#culture">Culture</a>
+                <a href="#contact-form" class="text-gray-300 hover:text-green-400 transition duration-300 py-2 w-full text-center" data-scroll-to="#contact-form">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20">
+
+        
+        <section id="hero-section" class="relative w-full h-[500px] md:h-[600px] bg-cover bg-center flex items-center justify-center text-white overflow-hidden" style="background-image: url('frontend/visuals/media/retro-gaming-console-setup.jfif');">
+            <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+            <div class="relative z-10 text-center p-6 md:p-8 bg-gray-800 bg-opacity-70 rounded-xl shadow-2xl max-w-2xl mx-auto transform rotate-2">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 text-green-300 leading-tight tracking-wide">
+                    The Cartridge Blowing Myth
+                </h1>
+                <p class="text-xl md:text-2xl mt-4 text-gray-200">
+                    Did it really work, or was it just 90s magic?
+                </p>
+                <p class="text-lg md:text-xl mt-2 text-yellow-300 font-semibold">
+                    Weekly Digest: 2025-09-15
+                </p>
+            </div>
+        </section>
+
+                <section id="ritual-intro" class="py-16 md:py-24 bg-gradient-to-tl from-gray-700 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4  items-center gap-10">
+                                <div class=" text-center ">
+                    <h2 class="titiles-games text-3xl md:text-5xl font-bold mb-6 text-green-400 leading-tight">
+                        Games
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                    </p>
+                </div>
+                  <div class="games-wrap">
+
+
+    <div class="game-card">
+      <img src="frontend/visuals/media/games1.webp" alt="Game 1">
+      <div class="game-content">
+        <div class="game-title">Space Adventure</div>
+        <a class="play-btn" href="Space-adventure.html">Play Now</a>
+      </div>
+    </div>
+
+    
+    <div class="game-card">
+      <img src="frontend/visuals/media/games2.webp" alt="Game 2">
+      <div class="game-content">
+        <div class="game-title">Zombie Run</div>
+        <a class="play-btn" href="Zombie-run.html">Play Now</a>
+      </div>
+    </div>
+
+  </div>
+            </div>
+        </section>
+        <section id="game-failure" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-800 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-3 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/old-tv-static-screen.jpg" alt="Old TV static screen" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-pink-400 leading-tight">
+                        When the Game Wouldn't Start
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        In the golden age of 8-bit and 16-bit consoles, a blank screen or a flickering image was a common, frustrating sight. The dread of a game not loading, the endless restarts, the silent plea to the console gods – these were the daily struggles of a 90s gamer. There were no patches, no quick downloads, just you and your console, locked in a battle of wills.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="method-birth" class="py-16 md:py-24 bg-gradient-to-tl from-gray-800 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center md:text-right">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-blue-400 leading-tight">
+                        The Birth of the Ritual
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        No one truly remembers who blew first, or where the idea originated. Was it a desperate parent? A frustrated older sibling? The legend spread like wildfire through schoolyards and arcades: if your game wasn't working, just take out the cartridge, give it a good blow, and try again. It was an act born of necessity, a folk remedy for a digital ailment.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative transform rotate-3 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/child-blowing-cartridge.jpg" alt="Child blowing into a Nintendo cartridge" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="collective-belief" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-700 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-2 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/kids-playing-retro-games_17.jpg" alt="Group of kids playing video games" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-yellow-400 leading-tight">
+                        A Collective Act of Faith
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        This wasn't just a personal quirk; it was a shared experience, a secret handshake among gamers. Everyone knew the drill. You didn't question it, you just did it. The act of blowing became a testament to the power of shared belief, a ritual passed down from one console owner to the next, cementing its place in gaming folklore.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="ritual-intro" class="py-16 md:py-24 bg-gradient-to-tl from-gray-700 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center md:text-right">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-green-400 leading-tight">
+                        The Ritual Unveiled
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        The steps were simple, yet sacred: eject the stubborn cartridge, hold it firmly, take a deep breath, and deliver a forceful gust into the connector pins. Then, with bated breath and a silent prayer, reinsert the cartridge. The anticipation was palpable, the hope almost tangible. It was more than just blowing; it was an expression of pure, unadulterated gamer optimism.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative transform rotate-1 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/close-up-cartridge-pins.jpg" alt="Close-up of cartridge pins" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="why-it-worked" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-800 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-4 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/gamer-working-screen.jpg" alt="Gamer looking at a working TV screen" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-pink-400 leading-tight">
+                        The Illusion of Success
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        So, why did it *seem* to work? The truth is, the act of removing and reinserting the cartridge often fixed minor connection issues, regardless of the blowing. The placebo effect played a huge role. Our brains, desperate for a solution, attributed success to the ritual, reinforcing the belief with every successful game launch. It was a beautiful, collective delusion.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="magical-thinking" class="py-16 md:py-24 bg-gradient-to-tl from-gray-800 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center md:text-right">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-blue-400 leading-tight">
+                        90s Magical Thinking
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        Blowing into cartridges wasn't an isolated incident. The 90s were ripe with gaming superstitions: pressing 'B' and 'Down' to catch a Pokémon, holding the controller a certain way for better luck, or even whispering to your Game Boy. These were the innocent, often illogical, ways we tried to exert control over our digital worlds, a charming testament to our youthful imaginations.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative transform rotate-2 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/kids-playing-gameboy.png" alt="Kids playing Game Boy" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="gaming-spaces" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-700 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-1 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/90s-kids-room-console.webp" alt="90s kids room with console and TV" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-yellow-400 leading-tight">
+                        The Sacred Gaming Spaces
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        The ritual of blowing wasn't confined to a lab; it happened in our bedrooms, living rooms, and sometimes even in the garage. These were the sacred spaces where friendships were forged, rivalries born, and countless hours lost to pixelated adventures. The console, the TV, the stack of cartridges – each element a vital part of the 90s gaming landscape.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="side-effect" class="py-16 md:py-24 bg-gradient-to-tl from-gray-700 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center md:text-right">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-green-400 leading-tight">
+                        The Unforeseen Consequence
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        Little did we know, our enthusiastic puffs were actually doing more harm than good. The moisture and contaminants from our breath could accelerate corrosion on the delicate copper pins inside the cartridge, potentially shortening its lifespan. It was a dangerous side effect of a well-intentioned, yet misguided, ritual. Ignorance was bliss, until now.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative transform rotate-4 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/corroded-cartridge-pins.jpg" alt="Corroded cartridge pins" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="method-failure" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-800 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-3 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/frustrated-child-console.jpg" alt="Frustrated child with a console" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-pink-400 leading-tight">
+                        When Magic Failed Us
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        Despite our fervent belief, there were times when the ritual simply didn't work. The blank screen persisted, the flicker continued, and despair set in. These moments of failure were crushing, forcing us to confront the limits of our magical thinking. Sometimes, a cartridge was just truly broken, and no amount of blowing could bring it back to life.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="why-we-believed" class="py-16 md:py-24 bg-gradient-to-tl from-gray-800 to-gray-900 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center md:text-right">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-blue-400 leading-tight">
+                        The Psychology of Belief
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        Our belief in the blowing ritual wasn't just about fixing a game; it was about agency. In a world where technology felt like magic, and solutions were often beyond our understanding, this simple act gave us a sense of control. It was a tangible action we could take, a small rebellion against the unpredictability of early gaming hardware. We believed because we wanted to believe.
+                    </p>
+                </div>
+                <div class="md:w-1/2 relative transform rotate-2 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/child-thinking-game.webp" alt="Child thinking deeply about a game" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="culture" class="py-16 md:py-24 bg-gradient-to-br from-gray-900 to-gray-700 relative overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 relative transform -rotate-2 bg-gray-800 p-4 rounded-xl shadow-xl">
+                    <img src="frontend/visuals/media/retro-console-cartridges_7.webp" alt="Retro gaming console with cartridges" class="w-full h-64 md:h-80 object-cover rounded-lg border-4 border-gray-700">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-yellow-400 leading-tight">
+                        A Ritual, A Culture
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-300 leading-relaxed">
+                        Today, the act of blowing into a cartridge is more than just a quirky habit; it's a nostalgic symbol of a bygone era. It represents the innocence, the frustration, and the sheer joy of 90s gaming. It's a shared memory, a cultural touchstone that unites generations of gamers. The myth may be debunked, but the ritual lives on in our hearts.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact-form" class="py-16 md:py-24 bg-gradient-to-tl from-gray-800 to-gray-950 relative overflow-hidden">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-5xl font-bold text-center mb-12 text-green-300 leading-tight">
+                    Share Your 90s Gaming Story
+                </h2>
+                <div class="max-w-xl mx-auto p-8 md:p-10 bg-gray-800 rounded-2xl shadow-2xl border-4 border-blue-600 relative overflow-hidden transform rotate-1">
+                    <div class="absolute top-0 left-0 w-full h-8 bg-blue-700 flex items-center justify-between px-4 text-sm text-white font-mono">
+                        <span>C:\>_CONTACT.EXE</span>
+                        <span>[X]</span>
+                    </div>
+                    <div class="mt-10 mb-6 text-gray-300 text-center font-mono">
+                        <p>INPUT COMMAND: SEND_MESSAGE</p>
+                        <p>STATUS: AWAITING INPUT</p>
+                    </div>
+                    <form id="feedback-form" action="contact-confirmation.php" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-400 text-sm font-bold mb-2">NAME:</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. John Doe" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline bg-gray-700 border-gray-600 text-white" required  title="Name must be 2-50 characters, letters, spaces, hyphens, or apostrophes only.">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-400 text-sm font-bold mb-2">EMAIL:</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. your@email.com" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline bg-gray-700 border-gray-600 text-white" required title="Please enter a valid email address.">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-400 text-sm font-bold mb-2">MESSAGE:</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your cartridge blowing adventures..." class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline bg-gray-700 border-gray-600 text-white"></textarea>
+                        </div>
+                        <button type="submit" class="play-btn">
+                            SEND COMMAND
+                        </button>
+                    </form>
+                    <div id="form-success-message" class="hidden mt-6 text-green-400 font-semibold text-center font-mono">
+                        MESSAGE SENT. AWAITING REPLY...
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-950 text-white py-10 text-center relative z-40">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-4 text-green-400">
+                Stay Updated with MetaSkillForge
+            </h2>
+            <p class="text-gray-400 mb-6 max-w-2xl mx-auto">
+                Subscribe to our newsletter for more nostalgic dives into gaming history and the latest updates.
+            </p>
+            <form id="newsletter-form" action="newsletter-subscribed.php" method="POST" class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-lg mx-auto mb-8">
+                <input type="email" name="email" placeholder="Your Email Address" class="p-3 rounded-lg bg-gray-800 border border-gray-700 text-white w-full md:w-2/3 focus:outline-none focus:ring-2 focus:ring-blue-500" required pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" title="Please enter a valid email address.">
+                <button type="submit" class="play-btn">
+                    Subscribe
+                </button>
+            </form>
+            <div id="success-message" class="hidden mt-4 text-green-500 font-semibold mb-8">
+                Thanks for subscribing! You're now part of the MetaSkillForge community.
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2025 MetaSkillForge. All rights reserved.</p>
+                <div class="flex flex-wrap justify-center md:justify-end gap-4 mt-4 md:mt-0">
+                    <a href="privacy-notice.html" class="hover:text-gray-300">Privacy Policy</a>
+                    <a href="terms-use.html" class="hover:text-gray-300">Terms of Service</a>
+                    <a href="liability-disclaimer.html" class="hover:text-gray-300">Disclaimer</a>
+                    <a href="cookie-policy.html" class="hover:text-gray-300">Cookie Policy</a>
+                </div>
+            </div>
+            <div class="mt-8 text-gray-500">
+                <p>Contact us: <a href="mailto:info@MetaSkillForge.com" class="hover:text-gray-300 word-break: break-all">info@MetaSkillForge.com</a> | Phone: <a href="tel:61886688137" class="hover:text-gray-300">61886688137</a> | Address: 33, Kirkstone Road, 3030, Melbourne, Australia</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-gray-800 text-white p-4 flex flex-col md:flex-row items-center justify-between shadow-lg z-50 text-sm">
+        <p class="mb-2 md:mb-0 md:mr-4">We use cookies to enhance your experience. By continuing, you agree to our <a href="cookie-policy.html" class="text-blue-400 hover:underline">Cookie Policy</a>.</p>
+        <div class="flex space-x-2">
+            <button id="accept-all-cookies" class="bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition duration-300 whitespace-normal break-words text-center">Accept All</button>
+            <button id="configure-cookies" class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300 whitespace-normal break-words text-center">Configure</button>
+        </div>
+    </div>
+
+    
+    <div id="cookie-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-[100] hidden">
+        <div class="bg-gray-900 p-8 rounded-lg shadow-xl max-w-md w-full m-4 border border-gray-700">
+            <h3 class="text-2xl font-bold mb-6 text-green-400">Cookie Settings</h3>
+            <div class="space-y-4">
+                <div>
+                    <label class="flex items-center cursor-pointer">
+                        <input type="checkbox" id="essential-cookies" class="form-checkbox h-5 w-5 text-blue-600" checked disabled>
+                        <span class="ml-3 text-gray-300">Essential Cookies <span class="text-xs text-gray-500">(Always active)</span></span>
+                    </label>
+                    <p class="text-gray-500 text-sm ml-8">These cookies are necessary for the website to function and cannot be switched off.</p>
+                </div>
+                <div>
+                    <label class="flex items-center cursor-pointer">
+                        <input type="checkbox" id="analytics-cookies" class="form-checkbox h-5 w-5 text-blue-600">
+                        <span class="ml-3 text-gray-300">Analytics Cookies</span>
+                    </label>
+                    <p class="text-gray-500 text-sm ml-8">These cookies help us understand how visitors interact with our website.</p>
+                </div>
+                <div>
+                    <label class="flex items-center cursor-pointer">
+                        <input type="checkbox" id="marketing-cookies" class="form-checkbox h-5 w-5 text-blue-600">
+                        <span class="ml-3 text-gray-300">Marketing Cookies</span>
+                    </label>
+                    <p class="text-gray-500 text-sm ml-8">These cookies are used to track visitors across websites to display relevant ads.</p>
+                </div>
+            </div>
+            <div class="mt-8 flex justify-end space-x-4">
+                <button id="save-cookie-settings" class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-5 rounded-lg transition duration-300 whitespace-normal break-words text-center">Save Selection</button>
+                <button id="cancel-cookie-settings" class="bg-gray-600 hover:bg-gray-700 text-white py-2 px-5 rounded-lg transition duration-300 whitespace-normal break-words text-center">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="frontend/global.js"></script>
+</body>
+</html>
